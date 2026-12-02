@@ -67,7 +67,7 @@ const PROJECTS = [
       "Trained and compared Random Forest and XGBoost classifiers to detect suspicious wallet behavior.",
       "Applied anomaly detection thresholds to reduce financial cyber risk on imbalanced transaction datasets."
     ],
-    github: "https://github.com/manikantap75"
+    github: "https://github.com/manikantap75/bitcoin-ransomware-detection"
   },
   {
     id: "pg-life",
@@ -82,22 +82,22 @@ const PROJECTS = [
       "Built user review/rating modules and property interest bookmarking.",
       "Engineered secure user authentication and session management for cross-device usability."
     ],
-    github: "https://github.com/manikantap75"
+    github: "https://github.com/manikantap75/PGLife"
   },
   {
     id: "lung-cancer",
     title: "Lung Cancer Prediction System",
     category: "ml",
     badge: "Healthcare ML • Classification",
-    summary: "Clinical risk-prediction pipeline performing data cleaning, exploratory analysis, and supervised classification tuned to minimize false negatives.",
-    tags: ["Python", "Pandas", "Scikit-learn", "Logistic Regression", "SVM", "Decision Tree"],
-    arch: ["Clinical Dataset", "EDA & Missing Imputation", "Outlier & Feature Selection", "Model Tuning (LR/DT/SVM)", "Recall Optimization"],
+    summary: "Clinical risk-prediction pipeline performing data cleaning, exploratory analysis, and supervised classification with a Streamlit decision support UI tuned to minimize false negatives.",
+    tags: ["Python", "Pandas", "Scikit-learn", "Streamlit", "Logistic Regression", "SVM"],
+    arch: ["Clinical Dataset", "EDA & Feature Engineering", "Model Tuning (LR/DT/SVM)", "Recall Optimization", "Streamlit Decision UI"],
     highlights: [
       "Cleaned clinical records using exploratory data analysis, missing-value imputation, and outlier handling.",
       "Evaluated Logistic Regression, Decision Tree, and Support Vector Machine models.",
-      "Tuned decision boundaries specifically to maximize recall and minimize dangerous false negatives."
+      "Built a Streamlit decision support UI and tuned decision boundaries to minimize false negatives."
     ],
-    github: "https://github.com/manikantap75"
+    github: "https://github.com/manikantap75/Lung_Cancer_Prediction"
   }
 ];
 
