@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manikanta Pagadala | Software Engineer Portfolio</title>
+  <meta name="description" content="Interactive portfolio of Manikanta Pagadala — Software Engineer skilled in C++, Java/Spring Boot, Oracle Cloud/APEX, Machine Learning, and Full-Stack Web." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Animated Network Canvas -->
+  <canvas id="bgCanvas" aria-hidden="true"></canvas>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="brand">
+        <span class="brand-dot"></span>
+        <span>MP<span class="accent">.dev</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#lab">Live Frame Lab</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" title="Toggle Dark/Light Mode" aria-label="Toggle theme">
+          <span id="themeIcon">☀️</span>
+        </button>
+        <a href="https://github.com/manikantap75" target="_blank" rel="noopener" class="btn btn-sm btn-outline">GitHub ↗</a>
+        <button class="hamburger" id="menuBtn" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            Open to Software Engineering &amp; Cloud Roles
+          </div>
+          <h1>
+            Hi, I'm <span class="gradient-text">Manikanta Pagadala</span>
+          </h1>
+          <div class="typewriter-row">
+            <span class="mono prefix">&gt;_</span>
+            <span id="typewriter" class="typewriter-text"></span>
+            <span class="cursor">|</span>
+          </div>
+          <p class="hero-desc">
+            B.Tech CSE graduate (<strong>8.33 CGPA</strong>) and <strong>Assistant System Engineer (9 months @ TCS)</strong> building
+            concurrent <strong>C++17 TCP/UDP network engines</strong>, <strong>Java/Spring Boot APIs</strong>,
+            <strong>Oracle APEX &amp; Autonomous DB</strong> enterprise platforms, and <strong>ML anomaly pipelines</strong>.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <a href="#lab" class="btn btn-glass">Try Live PNR1 Frame Lab ⚡</a>
+            <button class="btn btn-outline" id="copyEmailBtn" data-email="pagadalamanikanta35@gmail.com">
+              Copy Email
+            </button>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric-card">
+              <span class="metric-val" data-target="5">0</span>
+              <span class="metric-lbl">Core Domain Projects</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-val" data-target="9">0</span>
+              <span class="metric-lbl">Months @ TCS</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-val" data-target="30">0</span>
+              <span class="metric-lbl">DB Tables in EMS</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-val" data-text="8.33">8.33</span>
+              <span class="metric-lbl">B.Tech CSE CGPA</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Terminal Card -->
+        <div class="hero-terminal reveal">
+          <div class="terminal-header">
+            <div class="term-dots">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <span class="term-title mono">manikanta@dev — interactive-shell</span>
+          </div>
+          <div class="terminal-tabs" role="tablist">
+            <button class="term-tab active" data-tab="whoami">whoami</button>
+            <button class="term-tab" data-tab="stack">stack.json</button>
+            <button class="term-tab" data-tab="metrics">projects --stats</button>
+          </div>
+          <pre class="terminal-body mono" id="terminalOutput"></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Highlights -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">01 / ENGINEERING PROFILE</span>
+          <h2>Bridging Systems Performance &amp; Enterprise Cloud</h2>
+        </div>
+        <div class="about-grid">
+          <div class="glass-card reveal">
+            <div class="card-icon">⚙️</div>
+            <h3>Systems &amp; Concurrency</h3>
+            <p>C++17 RAII sockets, custom thread pools (<code>std::mutex</code>, <code>condition_variable</code>), binary packet framing, and IEEE 802.3 CRC32 verification.</p>
+          </div>
+          <div class="glass-card reveal">
+            <div class="card-icon">🚀</div>
+            <h3>Enterprise Backend</h3>
+            <p>9 months production engineering at TCS developing RESTful services with Java, Spring Boot, Angular, and MySQL in Agile sprints.</p>
+          </div>
+          <div class="glass-card reveal">
+            <div class="card-icon">☁️</div>
+            <h3>Oracle Cloud &amp; DB</h3>
+            <p>30-table normalized schemas, PL/SQL business packages, ORDS REST APIs, Oracle APEX dashboards, and OIC/BPMN workflow modeling.</p>
+          </div>
+          <div class="glass-card reveal">
+            <div class="card-icon">🧠</div>
+            <h3>Applied Machine Learning</h3>
+            <p>End-to-end Scikit-learn &amp; XGBoost pipelines covering graph feature engineering, anomaly detection, and clinical data classification.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Skills Matrix -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">02 / TECHNICAL ARSENAL</span>
+          <h2>Interactive Skills Matrix</h2>
+          <p class="section-sub">Filter by engineering domain to inspect core tools and technologies.</p>
+        </div>
+
+        <div class="filter-bar reveal" id="skillFilters">
+          <button class="filter-pill active" data-skill="all">All Skills</button>
+          <button class="filter-pill" data-skill="systems">Systems &amp; C/C++</button>
+          <button class="filter-pill" data-skill="backend">Backend &amp; Java</button>
+          <button class="filter-pill" data-skill="cloud">Oracle Cloud &amp; DB</button>
+          <button class="filter-pill" data-skill="ml">ML &amp; Data</button>
+          <button class="filter-pill" data-skill="web">Full-Stack Web</button>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Projects Showcase -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">03 / FEATURED WORK</span>
+          <h2>5 Projects Across 5 Engineering Domains</h2>
+          <p class="section-sub">Click <strong>Inspect Architecture</strong> on any card to explore workflows, schemas, and engineering decisions.</p>
+        </div>
+
+        <div class="filter-bar reveal" id="projectFilters">
+          <button class="filter-pill active" data-cat="all">All Projects (5)</button>
+          <button class="filter-pill" data-cat="systems">Systems &amp; C++</button>
+          <button class="filter-pill" data-cat="cloud">Enterprise Cloud (EMS)</button>
+          <button class="filter-pill" data-cat="ml">Machine Learning</button>
+          <button class="filter-pill" data-cat="web">Full-Stack Web</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Live PNR1 Packet Frame & CRC32 Lab -->
+    <section class="section" id="lab">
+      <div class="container">
+        <div class="lab-wrapper glass-card reveal">
+          <div class="lab-info">
+            <span class="eyebrow">INTERACTIVE DEMO // SOCKET ENGINE</span>
+            <h2>Live <code>PNR1</code> Binary Frame &amp; CRC32 Inspector</h2>
+            <p>
+              Test the exact wire protocol implemented in my <strong>Multi-Threaded TCP/UDP Socket Engine</strong>.
+              Type any message below and watch it serialize in real time with big-endian length prefixing and an
+              <strong>IEEE 802.3 CRC32</strong> checksum.
+            </p>
+            <div class="lab-controls">
+              <label for="labMsgType">Message Type</label>
+              <select id="labMsgType">
+                <option value="1">0x01 — PING</option>
+                <option value="3" selected>0x03 — ECHO_REQ</option>
+                <option value="5">0x05 — TELEMETRY</option>
+                <option value="6">0x06 — STATS_REQ</option>
+              </select>
+
+              <label for="labPayload">Payload Text</label>
+              <input type="text" id="labPayload" value="Qualcomm_Modem_Telemetry_01" maxlength="64" placeholder="Enter payload..." />
+            </div>
+          </div>
+
+          <div class="lab-output mono">
+            <div class="frame-diagram">
+              <div class="frame-seg magic">
+                <small>MAGIC (4B)</small>
+                <span>50 4E 52 31</span>
+              </div>
+              <div class="frame-seg type">
+                <small>TYPE (1B)</small>
+                <span id="outType">03</span>
+              </div>
+              <div class="frame-seg len">
+                <small>LENGTH (4B)</small>
+                <span id="outLen">00 00 00 1B</span>
+              </div>
+              <div class="frame-seg crc">
+                <small>CRC32 (4B)</small>
+                <span id="outCrc">-- -- -- --</span>
+              </div>
+            </div>
+            <div class="hex-dump-box">
+              <div class="hex-label">Full Serialized Wire Packet (<span id="outTotalBytes">0</span> bytes):</div>
+              <div class="hex-bytes" id="outHex"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience, Education & Certifications -->
+    <section class="section" id="experience">
+      <div class="container exp-layout">
+        <div class="reveal">
+          <div class="section-head">
+            <span class="eyebrow">04 / TIMELINE</span>
+            <h2>Experience &amp; Education</h2>
+          </div>
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="timeline-dot"></span>
+              <span class="timeline-date">9 Months • Hyderabad, India</span>
+              <h3>Assistant System Engineer — Tata Consultancy Services (TCS)</h3>
+              <ul>
+                <li>Engineered RESTful APIs in <strong>Java &amp; Spring Boot</strong> with request validation and custom exception handling backed by <strong>MySQL</strong>.</li>
+                <li>Integrated backend microservices with <strong>Angular</strong> UI components and executed API endpoint validation.</li>
+                <li>Delivered features in <strong>Agile</strong> sprints using <strong>Git/GitHub</strong> for code reviews and defect tracking.</li>
+              </ul>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-dot"></span>
+              <span class="timeline-date">2021 – 2025 • Guntur, Andhra Pradesh</span>
+              <h3>B.Tech in Computer Science &amp; Engineering — R.V.R &amp; J.C College of Engineering</h3>
+              <p class="cgpa-badge">CGPA: 8.33 / 10.0</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <div class="section-head">
+            <span class="eyebrow">05 / CREDENTIALS</span>
+            <h2>Certifications &amp; Badges</h2>
+          </div>
+          <div class="cert-list">
+            <div class="cert-card">
+              <span class="cert-badge">Oracle</span>
+              <div>
+                <h4>Oracle Fusion AI Agent</h4>
+                <small>Oracle Corporation • Certified</small>
+              </div>
+            </div>
+            <div class="cert-card">
+              <span class="cert-badge google">Google</span>
+              <div>
+                <h4>Data Analytics Professional</h4>
+                <small>Google / Coursera</small>
+              </div>
+            </div>
+            <div class="cert-card">
+              <span class="cert-badge ml">ML</span>
+              <div>
+                <h4>Machine Learning</h4>
+                <small>Skill Dzire</small>
+              </div>
+            </div>
+            <div class="cert-card">
+              <span class="cert-badge code">Code</span>
+              <div>
+                <h4>Java, NPTEL &amp; HackerRank</h4>
+                <small>Udemy Java, Multiple NPTEL &amp; HackerRank Badges</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-box glass-card reveal">
+          <span class="eyebrow">06 / GET IN TOUCH</span>
+          <h2>Let's Build Reliable Software Together</h2>
+          <p>Looking for Software Engineering, Backend, Systems, or Oracle Cloud roles. Reach out directly below!</p>
+          <div class="contact-links">
+            <a href="mailto:pagadalamanikanta35@gmail.com" class="btn btn-primary">✉ pagadalamanikanta35@gmail.com</a>
+            <a href="tel:+917093831595" class="btn btn-outline">📞 +91 7093831595</a>
+            <a href="https://github.com/manikantap75" target="_blank" rel="noopener" class="btn btn-outline">💻 github.com/manikantap75</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Manikanta Pagadala • Built with Vanilla HTML5, CSS3 &amp; JavaScript</p>
+  </footer>
+
+  <!-- Interactive Project Deep-Dive Modal -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">✕</button>
+      <div class="modal-category" id="modalCategory"></div>
+      <h2 id="modalTitle"></h2>
+      <p class="modal-summary" id="modalSummary"></p>
+
+      <div class="modal-section">
+        <h4>Architecture &amp; Data Flow</h4>
+        <div class="arch-flow" id="modalArch"></div>
+      </div>
+
+      <div class="modal-section">
+        <h4>Key Engineering Highlights</h4>
+        <ul id="modalHighlights"></ul>
+      </div>
+
+      <div class="modal-section">
+        <h4>Tech Stack</h4>
+        <div class="tag-row" id="modalTags"></div>
+      </div>
+
+      <div class="modal-actions" id="modalActions"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">Copied to clipboard!</div>
+
+  <script src="app.js"></script>
+</body>
+</html>
